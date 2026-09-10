@@ -12,9 +12,3 @@ Developer @ [Ephemeral Interactive](https://github.com/ephemeral-interactive) â€
 Founder @ [inertia-lighting](https://github.com/inertia-lighting) â€” scalable, real-time lighting tech
 
 Founder @ [avant-solutions](https://github.com/avant-solutions) - lighting solutions focusing in large scale virtual show concepts 
-
----
-### Links
-
-GitHub: [@nerusleep](https://github.com/nerusleep)  
-Org: [@inertia-lighting](https://github.com/inertia-lighting)
