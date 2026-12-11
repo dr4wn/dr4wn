@@ -1,6 +1,6 @@
 # Sam Canelo
 
-CS @ UMass Boston (Dec 2028) · Founder of Inertia Lighting\
+CS @ UMass Boston · Founder of Inertia Lighting\
 Previously at Interscope Records, Mass General Brigham and MathWorks
 
 ### Selected work
@@ -12,4 +12,4 @@ Previously at Interscope Records, Mass General Brigham and MathWorks
 
 <sub>TypeScript · Python · SQL · Luau · Node.js · React · PostgreSQL · AWS · Docker</sub>
 
-[canelo.cc](https://canelo.cc) · [LinkedIn](https://linkedin.com/in/samircanelo)
+[canelo.cc](https://canelo.cc) · [contact](mailto:samir@canelo.cc)
