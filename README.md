@@ -12,6 +12,6 @@ Previously at Interscope Records, Mass General Brigham and MathWorks
 **[Inertia Lighting](https://github.com/Inertia-Lighting)**: licensing API in TypeScript and PostgreSQL serving 7,800+ users\
 **Interscope Records**: real-time lighting sync for Roblox concerts, 240,000+ daily players at launch
 
-<sub>TypeScript · Python · SQL · Luau · Node.js · React · PostgreSQL · AWS · Docker</sub>
+<sub>TypeScript · Python · C# · SQL · Luau · Node.js · React · PostgreSQL · AWS · Docker</sub>
 
 [canelo.cc](https://canelo.cc) · [contact](mailto:samir@canelo.cc)
